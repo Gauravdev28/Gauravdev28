@@ -25,41 +25,38 @@ jobs:
           response="$(curl -fsSL "https://github-contributions-api.jogruber.de/v4/Gauravdev28?y=2026")"
           total="$(jq -r '.total["2026"] // empty' <<< "$response")"
           if [[ -z "$total" || ! "$total" =~ ^[0-9]+$ ]]; then
-            echo "Could not read the 2026 contribution total from the contribution API." >&2
+            echo "Could not read the 2026 contribution total." >&2
             exit 1
           fi
           echo "total=$total" >> "$GITHUB_OUTPUT"
 
-      - name: Render repeating animated speedometer
+      - name: Render full-round animated speedometer
         env:
           TOTAL: ${{ steps.stats.outputs.total }}
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p dist
-          # Map the annual total to a 0–180 degree gauge sweep, capped at 2,000.
-          angle="$(awk -v n="$TOTAL" 'BEGIN { a=(n/2000)*180; if (a>180) a=180; printf "%.1f", a }')"
-          end_angle="$(awk -v a="$angle" 'BEGIN { printf "%.1f", -90+a }')"
-          dash_offset="$(awk -v a="$angle" 'BEGIN { printf "%.1f", 226-(226*a/180) }')"
           cat > dist/speedometer.svg <<SVG
-          <svg xmlns="http://www.w3.org/2000/svg" width="300" height="205" viewBox="0 0 300 205" role="img" aria-label="2026 GitHub contributions: $TOTAL">
+          <svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300" role="img" aria-label="2026 GitHub contributions: $TOTAL">
             <defs>
-              <linearGradient id="g" x1="0" x2="1">
+              <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
                 <stop offset="0%" stop-color="#6C8EBF"/>
                 <stop offset="100%" stop-color="#A78BFA"/>
               </linearGradient>
             </defs>
-            <rect width="300" height="205" rx="16" fill="#1b1b2a"/>
-            <text x="150" y="27" text-anchor="middle" fill="#9dbcf8" font-size="13" font-family="Arial" letter-spacing="1.8">2026 CONTRIBUTIONS</text>
-            <path d="M 78 145 A 72 72 0 0 1 222 145" fill="none" stroke="#343448" stroke-width="13" stroke-linecap="round"/>
-            <path d="M 78 145 A 72 72 0 0 1 222 145" fill="none" stroke="url(#g)" stroke-width="13" stroke-linecap="round" stroke-dasharray="226" stroke-dashoffset="$dash_offset"/>
+            <rect width="300" height="300" rx="18" fill="#1b1b2a"/>
+            <text x="150" y="35" text-anchor="middle" fill="#9dbcf8" font-size="13" font-family="Arial" letter-spacing="1.8">2026 CONTRIBUTIONS</text>
+            <circle cx="150" cy="150" r="94" fill="none" stroke="#343448" stroke-width="13"/>
+            <circle cx="150" cy="150" r="94" fill="none" stroke="url(#ring)" stroke-width="13" stroke-linecap="round" stroke-dasharray="591" stroke-dashoffset="0" transform="rotate(-90 150 150)"/>
             <g>
-              <path d="M150 145 L150 83" stroke="#f5f5f5" stroke-width="3.5" stroke-linecap="round"/>
-              <animateTransform attributeName="transform" type="rotate" values="-90 150 145;$end_angle 150 145;-90 150 145" keyTimes="0;0.5;1" dur="5s" repeatCount="indefinite"/>
+              <path d="M150 150 L150 67" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+              <animateTransform attributeName="transform" type="rotate" from="0 150 150" to="360 150 150" dur="5s" repeatCount="indefinite"/>
             </g>
-            <circle cx="150" cy="145" r="7" fill="#A78BFA"/>
-            <text x="150" y="112" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold" font-family="Arial">$TOTAL</text>
-            <text x="150" y="181" text-anchor="middle" fill="#b8b8d0" font-size="11" font-family="Arial">TOTAL CONTRIBUTIONS</text>
+            <circle cx="150" cy="150" r="9" fill="#A78BFA" stroke="#ffffff" stroke-width="2"/>
+            <text x="150" y="132" text-anchor="middle" fill="#ffffff" font-size="31" font-weight="bold" font-family="Arial">$TOTAL</text>
+            <text x="150" y="184" text-anchor="middle" fill="#b8b8d0" font-size="11" font-family="Arial">TOTAL CONTRIBUTIONS</text>
+            <text x="150" y="270" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial" letter-spacing="1.5">BUILD • LEARN • SHIP</text>
           </svg>
           SVG
 
