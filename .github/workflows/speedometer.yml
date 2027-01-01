@@ -37,13 +37,13 @@ jobs:
           (( value > 1500 )) && value=1500
           angle="$(awk -v n="$value" 'BEGIN { printf "%.2f", -90 + (n/1500)*180 }')"
           offset="$(awk -v n="$value" 'BEGIN { printf "%.2f", 361.28*(1-n/1500) }')"
-          cat > dist/speedometer-2026.svg <<SVG
+          cat > dist/speedometer-2026-v2.svg <<SVG
           <svg xmlns="http://www.w3.org/2000/svg" width="360" height="245" viewBox="0 0 360 245" role="img" aria-label="2026 GitHub contributions: $TOTAL of 1500">
             <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#6C8EBF"/><stop offset="100%" stop-color="#A78BFA"/></linearGradient></defs>
             <rect width="360" height="245" rx="18" fill="#1b1b2a"/>
             <text x="180" y="29" text-anchor="middle" fill="#9dbcf8" font-size="13" font-family="Arial" letter-spacing="1.5">2026 CONTRIBUTIONS</text>
-            <path d="M65 174 A115 115 0 0 0 295 174" fill="none" stroke="#343448" stroke-width="15" stroke-linecap="round"/>
-            <path d="M65 174 A115 115 0 0 0 295 174" fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="round" stroke-dasharray="361.28" stroke-dashoffset="$offset"/>
+            <path d="M65 174 A115 115 0 0 1 295 174" fill="none" stroke="#343448" stroke-width="15" stroke-linecap="round"/>
+            <path d="M65 174 A115 115 0 0 1 295 174" fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="round" stroke-dasharray="361.28" stroke-dashoffset="$offset"/>
             <g>
               <path d="M180 174 L180 78" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
               <animateTransform attributeName="transform" type="rotate" values="-90 180 174;$angle 180 174;-90 180 174" keyTimes="0;0.75;1" dur="5s" repeatCount="indefinite"/>
