@@ -276,7 +276,7 @@ An interactive developer portfolio inspired by a digital notebook, combining 3D 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Gauravdev28/Gauravdev28/output/speedometer-2026.svg?v=1" width="220" alt="Animated developer speedometer" />
+<img src="https://raw.githubusercontent.com/Gauravdev28/Gauravdev28/output/speedometer-2026-v2.svg?v=2" width="220" alt="Animated developer speedometer" />
 
 *Building · Learning · Shipping*
 
