@@ -1,22 +1,16 @@
+
+
 <div align="center">
 
 # Hi, I'm Gaurav Agarwal 👋
 
-### B.Tech AI & ML Student | AI/ML Developer | Full-Stack Developer
+### AI & Machine Learning Student | Software Developer | Full-Stack & AI Engineer
 
-I enjoy building practical software applications using Artificial Intelligence, Machine Learning, and Full-Stack Development.
+I build practical software products that combine **Artificial Intelligence, backend engineering, and thoughtful user experiences**—from multi-tenant learning platforms and offline-first applications to intelligent voice assistants and machine learning systems.
 
-<p>
-  <a href="https://github.com/Gauravdev28">
-    <img src="https://img.shields.io/badge/GitHub-Gauravdev28-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/gauravdeveloper">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
-  </a>
-  <a href="https://gauravagl.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel" alt="Portfolio"/>
-  </a>
-</p>
+[![GitHub](https://img.shields.io/badge/GitHub-Gauravdev28-181717?style=for-the-badge&logo=github)](https://github.com/Gauravdev28)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel)](https://gauravagl.vercel.app)
 
 </div>
 
@@ -24,192 +18,221 @@ I enjoy building practical software applications using Artificial Intelligence, 
 
 ## 👨‍💻 About Me
 
-I'm a B.Tech student specializing in Artificial Intelligence and Machine Learning at ITM University, Gwalior.
+I'm pursuing a **B.Tech in Artificial Intelligence and Machine Learning at ITM University, Gwalior**.
 
-I'm interested in developing intelligent applications and solving real-world problems through software and AI.
+My primary focus is designing and developing complete software systems, with an interest in AI-powered products, scalable backend architectures, and reliable application engineering.
 
-- 🎓 B.Tech in Artificial Intelligence and Machine Learning.
-- 💻 Interested in Full-Stack Development.
-- 🤖 Exploring Machine Learning, Deep Learning, and Generative AI.
-- 🧠 Working with Python, React, TypeScript, and backend technologies.
-- 🚀 Building practical projects and learning new technologies.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
+- ⚙️ Building full-stack applications and backend systems.
+- 🧠 Exploring LLMs, computer vision, predictive analytics, and voice AI.
+- 🗄️ Working with relational databases, local-first storage, and cloud synchronization.
+- 🚀 Focused on turning ideas into practical, working software.
 
 ---
 
 ## 🛠️ Technical Skills
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**💻 Programming Languages**
-
-Python · C++ · JavaScript · TypeScript · SQL · HTML · CSS
-
-**🎨 Frontend Development**
-
-React · Vite · Tailwind CSS · Three.js · Recharts · GSAP
-
-**⚙️ Backend Development**
-
-Django · Django REST Framework · FastAPI · REST APIs · Celery · Django Channels
-
-</td>
-<td width="50%" valign="top">
-
-**🤖 AI & Machine Learning**
-
-Scikit-learn · PyTorch · Pandas · NumPy · XGBoost · SHAP · CNN · Computer Vision
-
-**🗄️ Databases**
-
-MySQL · PostgreSQL · Redis
-
-**☁️ Tools & Technologies**
-
-Git · GitHub · Docker · Docker Compose · Nginx · Azure · Linux · VS Code
-
-**🎙️ Generative AI & Voice AI**
-
-Ollama · Qwen3 · Faster-Whisper · Piper TTS
-
-</td>
-</tr>
-</table>
+| Category | Technologies |
+|---|---|
+| **Languages** | Python, C++, JavaScript, TypeScript, Dart, SQL |
+| **Frontend** | React, React Native, Vite, Tailwind CSS, Three.js, GSAP |
+| **Backend** | Django, Django REST Framework, FastAPI, REST APIs, Celery, Django Channels |
+| **AI / ML** | Scikit-learn, PyTorch, Pandas, NumPy, XGBoost, SHAP, CNN, Vision Transformers |
+| **Generative & Voice AI** | Ollama, Qwen, Faster-Whisper, Piper TTS |
+| **Databases** | PostgreSQL, MySQL, SQLite, Redis, Firebase |
+| **Mobile & Desktop** | Flutter, Dart |
+| **Tools & Infrastructure** | Git, GitHub, Docker, Docker Compose, Nginx, Linux |
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. ExamIIO — Online Examination Platform
+My work spans enterprise software, application engineering, AI systems, and interactive experiences.
 
-A university examination and assessment platform designed to manage online examinations and technical assessments.
+### 1. AILM — AI Integrated Learning Management Platform
 
-**Key Features**
-- SQL, MCQ, Coding, and Data Analytics assessments.
-- Admin, Faculty, Student, and Proctor workflows.
-- Question and examination management.
-- Online coding assessments and automated evaluation.
-- Proctor assignment and examination monitoring.
-- Student results and gradebook management.
-- Examination security controls.
+An extensible, multi-tenant university learning management platform designed to support institutional academic workflows and AI-powered learning capabilities.
 
-**Technologies:** React, TypeScript, Python, Django, MySQL, Redis, Docker, Azure.
+**Technical highlights**
+- Multi-tenant institutional architecture.
+- Academic, student, faculty, and examination management.
+- Role-based access control and institutional permissions.
+- Assessment and evaluation workflows.
+- AI provider abstraction and learning analytics architecture.
+- Containerized infrastructure and database-backed services.
 
-**Repository:** Private
+**Tech Stack:** React, TypeScript, Django, PostgreSQL, pgvector, Redis, Docker.
 
----
-
-### 2. AI Restaurant Voice Assistant
-
-A local AI-powered restaurant assistant that interacts with customers through voice and helps manage food orders.
-
-**Key Features**
-- Voice-based customer interaction.
-- English, Hindi, and Hinglish support.
-- Menu understanding and food recommendations.
-- Speech recognition using Faster-Whisper.
-- Local AI model using Ollama and Qwen3.
-- Voice generation using Piper TTS.
-- Order creation, modification, and confirmation.
-
-**Technologies:** React, TypeScript, Python, FastAPI, Ollama, Qwen3, Faster-Whisper, Piper TTS.
-
-[View Repository](https://github.com/Gauravdev28/restaurant_voiceassistant)
+[Repository — Private](https://github.com/Gauravdev28/AILM)
 
 ---
 
-### 3. AI Student Success Prediction & Learning Analytics
+### 2. ExamIIO — Secure Online Examination Platform
 
-A machine learning project focused on predicting student examination performance and identifying students who may need academic support.
+An online examination and practical assessment platform built to support secure examinations, automated evaluation, and technical assessments.
 
-**Key Features**
-- Student examination marks prediction.
-- Linear Regression.
-- Random Forest Regressor.
-- Decision Tree Regressor.
-- Early-warning academic risk prediction.
-- XGBoost-based risk prediction.
-- SHAP-based model explainability.
-- Student performance analytics.
+**Technical highlights**
+- MCQ, SQL practical, coding, and data science assessments.
+- Examination monitoring and configurable proctoring.
+- Server-authoritative examination timers.
+- Dataset-based and notebook-based evaluation workflows.
+- Automated assessment evaluation and result management.
+- Role-based Admin, Faculty, Student, and Proctor workflows.
 
-**Technologies:** Python, Scikit-learn, Pandas, NumPy, XGBoost, SHAP.
+**Tech Stack:** React, TypeScript, Python, Django, Django REST Framework, MySQL, Redis, Docker.
 
-**Repository:** Private
+[Repository — Private](https://github.com/Gauravdev28/ExamIIO)
 
 ---
 
-### 4. Brain Tumor Classification
+### 3. LedgerSuite — Offline-First Accounting Software
 
-A deep learning project focused on brain tumor classification and MRI image analysis.
+An accounting and inventory application focused on reliable everyday business operations, with offline-first functionality and optional cloud synchronization.
 
-**Technologies:** Python, PyTorch, Deep Learning, Computer Vision.
+**Technical highlights**
+- Billing and invoice management.
+- Stock and inventory management.
+- Customer and supplier balances.
+- Basic accounting summaries and reports.
+- GST support.
+- Local database as the authoritative source for offline operations.
+- Optional cloud synchronization.
 
-**Repository:** Private
+**Tech Stack:** Flutter, Dart, Riverpod, Drift, SQLite, Supabase.
+
+[Repository — Private](https://github.com/Gauravdev28/ACCOUNTING_SOFTWARE)
+
+---
+
+### 4. Consultant App — Student Payment Management System
+
+A desktop/mobile-oriented student and consultant payment management application designed to manage student records, fee collections, and financial histories.
+
+**Technical highlights**
+- Student registration and record management.
+- Consultant and category management.
+- Student fee and payment ledgers.
+- Payment receipts and transaction management.
+- Backup and restore functionality.
+- Local database-driven workflows.
+
+**Tech Stack:** Flutter, Dart, Riverpod, Drift, SQLite.
+
+[Repository — Private](https://github.com/Gauravdev28/consultant_app)
 
 ---
 
 ### 5. AI Career Assistant
 
-A career preparation application focused on resume building and job description analysis.
+An AI-powered career preparation application designed to help students and individual job seekers understand their skills, improve resumes, and prepare for target roles.
 
-**Key Features**
-- Resume creation.
-- PDF export.
+**Technical highlights**
+- Resume creation and PDF export.
 - Job description analysis.
-- Skill gap identification.
-- ATS-based resume evaluation.
+- ATS-oriented resume evaluation.
+- Skill-gap identification.
+- Career preparation and role-focused workflows.
 
-**Repository:** Private
+**Tech Stack:** Python, FastAPI, React, TypeScript, AI/ML.
 
----
-
-### 6. Developer Portfolio
-
-My personal portfolio website showcasing my projects, technical skills, and development journey.
-
-**Technologies:** React, TypeScript, Tailwind CSS, Three.js, GSAP, Framer Motion.
-
-- [Portfolio Repository](https://github.com/Gauravdev28/Gaurav-Developer-Portfolio-)
-- [Live Portfolio](https://gauravagl.vercel.app)
+[Repository — Private](https://github.com/Gauravdev28/AI-Interview)
 
 ---
 
-### 7. IEEE Hackathon Website
+### 6. AI Restaurant Voice Assistant
 
-A website developed for a college hackathon, supporting event information and participant access.
+A voice-based restaurant assistant that uses speech recognition and locally hosted AI models to support conversational food ordering.
 
-**Technologies:** HTML, CSS, JavaScript.
+**Technical highlights**
+- Voice-based customer interaction.
+- English, Hindi, and Hinglish support.
+- Speech recognition using Faster-Whisper.
+- Local LLM integration through Ollama.
+- Voice generation using Piper TTS.
+- Conversational menu and order workflows.
 
-- [View Repository](https://github.com/Gauravdev28/IEEEHACKATHON)
-- [Live Website](https://gauravdev28.github.io/IEEEHACKATHON/)
+**Tech Stack:** React, TypeScript, Python, FastAPI, Ollama, Qwen, Faster-Whisper, Piper TTS.
+
+[View Repository](https://github.com/Gauravdev28/restaurant_voiceassistant)
 
 ---
 
-## 📚 Other Projects
+### 7. BrainTumorAI — Multi-Class Brain Tumor Classification
 
-Some of my other programming and development repositories:
+A deep learning research project focused on MRI-based brain tumor classification, image segmentation, and model explainability.
 
+**Technical highlights**
+- Hybrid CNN and Vision Transformer approach.
+- MRI image classification.
+- Attention U-Net-based segmentation.
+- Grad-CAM and attention-based explainability.
+
+**Tech Stack:** Python, PyTorch, CNN, Vision Transformers, Computer Vision.
+
+[Repository — Private](https://github.com/Gauravdev28/Multi-Class-Brain-Tumor-Classification)
+
+---
+
+### 8. AI Student Performance Analysis
+
+A machine learning research project focused on predicting student examination performance and identifying students who may need academic support.
+
+**Technical highlights**
+- Examination marks prediction.
+- Linear Regression, Random Forest, and Decision Tree models.
+- Early-warning academic risk prediction.
+- Calibrated XGBoost-based risk analysis.
+- SHAP-based model explainability.
+
+**Tech Stack:** Python, Scikit-learn, Pandas, NumPy, XGBoost, SHAP.
+
+[Repository — Private](https://github.com/Gauravdev28/ai-student-performace-analysis)
+
+---
+
+### 9. Review Web App — Form Builder & Analytics
+
+A web application for creating custom forms, collecting responses, and analyzing submitted data.
+
+**Technical highlights**
+- Dynamic form builder with multiple question types.
+- Public form sharing and response collection.
+- QR code and source-based response tracking.
+- Contact and response management.
+- Dashboard analytics and CSV export.
+- Firebase authentication and real-time data integration.
+
+**Tech Stack:** React, TypeScript, Vite, Firebase, Firestore, Recharts, Tailwind CSS.
+
+[Repository — Private](https://github.com/Gauravdev28/review_webapp)
+
+---
+
+### 10. Sketch Portfolio — Interactive Notebook Portfolio
+
+A creative developer portfolio designed as an interactive digital notebook, combining 3D elements, animations, and page-turn navigation.
+
+**Technical highlights**
+- Notebook-inspired interactive interface.
+- Animated 3D book experience.
+- Page-turn navigation and visual effects.
+- Skills, projects, introduction, and contact sections.
+- Resume preview and project inquiry interface.
+
+**Tech Stack:** React, TypeScript, Vite, Three.js, GSAP.
+
+[Repository — Private](https://github.com/Gauravdev28/sketch_portfolio)
+
+---
+
+## 📂 Other Projects
+
+A selection of additional development and programming repositories:
+
+- [Developer Portfolio](https://github.com/Gauravdev28/Gaurav-Developer-Portfolio-)
+- [IEEE Hackathon Website](https://github.com/Gauravdev28/IEEEHACKATHON)
+- [Python Programming Practice](https://github.com/Gauravdev28/python_programs)
 - [C++ Programming Practice](https://github.com/Gauravdev28/Cplusplus_Programming_Code)
-- [Python Programs](https://github.com/Gauravdev28/python_programs)
-- [Basic Chatbot](https://github.com/Gauravdev28/CodeAlpha_BasicChatbot)
-- [Hangman Game](https://github.com/Gauravdev28/CodeAlpha_HangmanGame)
-- [Employee Management Project](https://github.com/Gauravdev28/Employees_Management_Project-)
-- [Expense Tracking Project](https://github.com/Gauravdev28/Expenses_Tracking_Project)
-
----
-
-## 💼 Experience
-
-**CodeAlpha — Intern**
-
-- Worked on frontend development activities.
-- Gained practical experience in building web interfaces.
-
-**PreGrad — Coordinator**
-
-- Supported coordination and collaboration activities.
-- Worked with peers on technical and academic activities.
 
 ---
 
@@ -218,37 +241,38 @@ Some of my other programming and development repositories:
 - Artificial Intelligence and Machine Learning
 - Generative AI and Large Language Models
 - Deep Learning and Computer Vision
-- Full-Stack Web Development
-- Backend Development
-- Data Analytics
+- Full-Stack and Backend Engineering
+- Multi-Tenant SaaS Architecture
+- Offline-First Application Development
 - Conversational AI and Voice Automation
-- Cloud Deployment
+- Data Analytics and Explainable AI
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Gauravdev28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Statistics" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravdev28&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Gauravdev28&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/Gauravdev28">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/gauravdeveloper">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://gauravagl.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="mailto:gauravagldeveloper28@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
-
----
-
 <div align="center">
 
-**Thanks for visiting my GitHub profile!**
+[![GitHub](https://img.shields.io/badge/GitHub-Gauravdev28-181717?style=for-the-badge&logo=github)](https://github.com/Gauravdev28)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel)](https://gauravagl.vercel.app)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail)](mailto:gauravagldeveloper28@gmail.com)
 
-*Always learning, building, and exploring new technologies. 🚀*
+**Always learning. Always building. Always exploring. 🚀**
 
 </div>
+
