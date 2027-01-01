@@ -10,7 +10,7 @@ I build practical software products that combine **Artificial Intelligence, back
 
 [![GitHub](https://img.shields.io/badge/GitHub-Gauravdev28-181717?style=for-the-badge&logo=github)](https://github.com/Gauravdev28)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel)](https://gauravagl.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=for-the-badge&logo=vercel)](https://gauravdeveloper.vercel.app)
 
 </div>
 
