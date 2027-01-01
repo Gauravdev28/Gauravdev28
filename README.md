@@ -2,28 +2,41 @@
 
 <div align="center">
 
-# 📓 Gaurav Agarwal
+# Gaurav Agarwal
 
-### AI & Machine Learning Student · Software Developer · Builder
+### AI & Machine Learning Student | Full-Stack Developer | Software Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1000&color=6C8EBF&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems;Exploring+AI%2C+ML+%26+Generative+AI;Engineering+full-stack+applications;Turning+ideas+into+working+products" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3500&pause=1000&color=6C8EBF&center=true&vCenter=true&width=700&lines=Building+software+that+solves+real+problems;Exploring+AI%2C+ML+%26+Generative+AI;Engineering+full-stack+applications;Turning+ideas+into+working+products" alt="Typing animation" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Gauravdev28-24292f?style=flat-square&logo=github)](https://github.com/Gauravdev28)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-6C8EBF?style=flat-square&logo=vercel)](https://gauravagl.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C8EBF?style=flat-square&logo=vercel)](https://gauravagl.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:gauravagldeveloper28@gmail.com)
 
-*My digital notebook — a collection of things I build, learn, and explore.*
+*Welcome to my digital notebook — a collection of things I build, learn, and explore.*
 
 </div>
 
 ---
 
-## ✏️ 01. A Little About Me
+# 📓 TABLE OF CONTENTS
+
+- [01. About Me](#-01-about-me)
+- [02. Technical Skills](#-02-technical-skills)
+- [03. Featured Projects](#-03-featured-projects)
+- [04. Other Projects](#-04-other-projects)
+- [05. Areas of Interest](#-05-areas-of-interest)
+- [06. GitHub Statistics](#-06-github-statistics)
+- [07. Contribution Activity](#-07-contribution-activity)
+- [08. Connect With Me](#-08-connect-with-me)
+
+---
+
+## ✏️ 01. About Me
 
 I'm pursuing a **B.Tech in Artificial Intelligence and Machine Learning at ITM University, Gwalior**.
 
-I enjoy building complete software products, exploring intelligent systems, and solving practical problems through engineering.
+I enjoy designing and developing complete software products, exploring intelligent systems, and solving practical problems through engineering.
 
 - 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
 - ⚙️ Building full-stack applications and backend systems.
@@ -33,105 +46,106 @@ I enjoy building complete software products, exploring intelligent systems, and 
 
 ---
 
-## 🧰 02. My Technical Toolkit
+## 🧰 02. Technical Skills
 
-<div align="center">
+### Programming Languages
+`Python` `C++` `JavaScript` `TypeScript` `Dart` `SQL` `HTML` `CSS`
 
-**Languages**
+### Frontend Development
+`React` `Vite` `Tailwind CSS` `Three.js` `GSAP` `Recharts`
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,dart,html,css&perline=7" alt="Programming languages" />
+### Backend Development
+`Django` `Django REST Framework` `FastAPI` `REST APIs` `Celery` `Django Channels`
 
-**Frontend & Backend**
+### Artificial Intelligence & Machine Learning
+`Scikit-learn` `PyTorch` `Pandas` `NumPy` `XGBoost` `SHAP` `CNN` `Vision Transformers`
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,django,fastapi,nodejs&perline=6" alt="Frontend and backend technologies" />
+### Generative AI & Voice AI
+`Ollama` `Qwen` `Faster-Whisper` `Piper TTS` `LLM Integration`
 
-**AI, Machine Learning & Data**
+### Databases
+`PostgreSQL` `MySQL` `SQLite` `Firebase` `Firestore` `Redis`
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=6" alt="AI and machine learning technologies" />
+### Mobile & Application Development
+`Flutter` `Dart` `Riverpod` `Drift`
 
-**Databases, Infrastructure & Tools**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,redis,docker,git,github,linux,vscode&perline=10" alt="Databases and developer tools" />
-
-</div>
-
-Additional tools and frameworks:
-
-- **Backend:** Django REST Framework, Celery, Django Channels.
-- **Machine Learning:** Scikit-learn, Pandas, NumPy, XGBoost, SHAP.
-- **Voice AI:** Ollama, Qwen, Faster-Whisper, Piper TTS.
-- **Visualization:** Recharts, Three.js, GSAP.
+### Tools & Infrastructure
+`Git` `GitHub` `Docker` `Docker Compose` `Nginx` `Linux` `VS Code`
 
 ---
 
-## 🚀 03. Selected Projects
+## 🚀 03. Featured Projects
 
-*Some of the systems, applications, and experiments I've been working on.*
+*Selected engineering projects, applications, and research work.*
 
-### 01 — AILM
-**AI Integrated Learning Management Platform**
+### 01. AILM — AI Integrated Learning Management Platform
 
-A multi-tenant university learning management platform designed to support institutional academic workflows and AI-powered learning capabilities.
+**Category:** Enterprise SaaS | Full-Stack Development
 
-**Engineering highlights**
+A multi-tenant university learning management platform designed to support institutional academic workflows, examination management, and AI-powered learning capabilities.
+
+**Key Features**
 - Multi-tenant institutional architecture.
 - Academic, student, faculty, and examination management.
 - Role-based access control and institutional permissions.
 - Assessment and evaluation workflows.
 - AI provider abstraction and learning analytics architecture.
-- Containerized infrastructure and database-backed services.
+- Containerized infrastructure.
 
-**Stack:** React · TypeScript · Django · PostgreSQL · pgvector · Redis · Docker
+**Technology Stack:** React, TypeScript, Django, PostgreSQL, pgvector, Redis, Docker.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 02 — ExamIIO
-**Secure Online Examination Platform**
+### 02. ExamIIO — Secure Online Examination Platform
 
-An online examination and practical assessment platform designed for secure examinations, automated evaluation, and technical assessments.
+**Category:** EdTech | Full-Stack Development
 
-**Engineering highlights**
+A secure online examination platform designed to manage digital assessments, practical examinations, automated evaluation, and examination monitoring.
+
+**Key Features**
 - MCQ, SQL practical, coding, and data science assessments.
 - Examination monitoring and configurable proctoring.
 - Server-authoritative examination timers.
-- Dataset-based and notebook-based evaluation workflows.
-- Automated assessment evaluation and result management.
+- Dataset-based and notebook-based evaluation.
+- Automated grading and result management.
 - Admin, Faculty, Student, and Proctor workflows.
 
-**Stack:** React · TypeScript · Python · Django · DRF · MySQL · Redis · Docker
+**Technology Stack:** React, TypeScript, Python, Django, DRF, MySQL, Redis, Docker.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 03 — LedgerSuite
-**Offline-First Accounting Software**
+### 03. LedgerSuite — Offline-First Accounting Software
 
-An accounting and inventory application focused on reliable everyday business operations, with offline-first functionality and optional cloud synchronization.
+**Category:** FinTech | Application Development
 
-**Engineering highlights**
+An offline-first accounting and inventory application designed to support business billing, stock management, financial records, and optional cloud synchronization.
+
+**Key Features**
 - Billing and invoice management.
 - Stock and inventory management.
 - Customer and supplier balances.
-- Basic accounting summaries and reports.
 - GST support.
-- Local database as the authoritative source for offline operations.
+- Basic accounting summaries and reports.
+- Local-first database architecture.
 - Optional cloud synchronization.
 
-**Stack:** Flutter · Dart · Riverpod · Drift · SQLite · Supabase
+**Technology Stack:** Flutter, Dart, Riverpod, Drift, SQLite, Supabase.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 04 — Consultant App
-**Student Payment Management System**
+### 04. Consultant App — Student Payment Management System
 
-A student and consultant payment management application for maintaining student records, fee collections, and financial histories.
+**Category:** Application Development
 
-**Engineering highlights**
+A student and consultant management application designed to organize student records, fee collections, payment histories, and financial transactions.
+
+**Key Features**
 - Student registration and record management.
 - Consultant and category management.
 - Student fee and payment ledgers.
@@ -139,36 +153,38 @@ A student and consultant payment management application for maintaining student 
 - Backup and restore functionality.
 - Local database-driven workflows.
 
-**Stack:** Flutter · Dart · Riverpod · Drift · SQLite
+**Technology Stack:** Flutter, Dart, Riverpod, Drift, SQLite.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 05 — AI Career Assistant
-**AI-Powered Career Preparation**
+### 05. AI Career Assistant
 
-A career preparation application designed to help students and individual job seekers understand their skills, improve resumes, and prepare for target roles.
+**Category:** Artificial Intelligence | CareerTech
 
-**Engineering highlights**
+An AI-powered career preparation application designed to help students and individual job seekers analyze resumes, understand job requirements, and identify skill gaps.
+
+**Key Features**
 - Resume creation and PDF export.
 - Job description analysis.
 - ATS-oriented resume evaluation.
 - Skill-gap identification.
-- Career preparation and role-focused workflows.
+- Career preparation workflows.
 
-**Stack:** Python · FastAPI · React · TypeScript · AI/ML
+**Technology Stack:** Python, FastAPI, React, TypeScript, AI/ML.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 06 — AI Restaurant Voice Assistant
-**Local AI-Powered Restaurant Ordering**
+### 06. AI Restaurant Voice Assistant
 
-A voice-based restaurant assistant that uses speech recognition and locally hosted AI models to support conversational food ordering.
+**Category:** Generative AI | Voice AI
 
-**Engineering highlights**
+A conversational restaurant assistant that uses speech recognition, locally hosted language models, and text-to-speech to support multilingual voice-based food ordering.
+
+**Key Features**
 - Voice-based customer interaction.
 - English, Hindi, and Hinglish support.
 - Speech recognition using Faster-Whisper.
@@ -176,53 +192,58 @@ A voice-based restaurant assistant that uses speech recognition and locally host
 - Voice generation using Piper TTS.
 - Conversational menu and order workflows.
 
-**Stack:** React · TypeScript · Python · FastAPI · Ollama · Qwen · Faster-Whisper · Piper TTS
+**Technology Stack:** Python, FastAPI, React, Ollama, Qwen, Faster-Whisper, Piper TTS.
 
 [View Repository](https://github.com/Gauravdev28/restaurant_voiceassistant)
 
 ---
 
-### 07 — BrainTumorAI
-**Multi-Class Brain Tumor Classification**
+### 07. BrainTumorAI — Multi-Class Brain Tumor Classification
 
-A deep learning research project focused on MRI-based brain tumor classification, image segmentation, and model explainability.
+**Category:** Deep Learning | Healthcare AI
 
-**Engineering highlights**
+A medical imaging research project combining CNNs and Vision Transformers for brain tumor classification, MRI segmentation, and explainable AI visualization.
+
+**Key Features**
 - Hybrid CNN and Vision Transformer approach.
 - MRI image classification.
 - Attention U-Net-based segmentation.
-- Grad-CAM and attention-based explainability.
+- Grad-CAM visualization.
+- Attention-based model explainability.
 
-**Stack:** Python · PyTorch · CNN · Vision Transformers · Computer Vision
+**Technology Stack:** Python, PyTorch, CNN, Vision Transformers, Computer Vision.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 08 — AI Student Performance Analysis
-**Student Success Prediction & Learning Analytics**
+### 08. AI Student Performance Analysis
 
-A machine learning research project focused on predicting student examination performance and identifying students who may need academic support.
+**Category:** Machine Learning | Educational Analytics
 
-**Engineering highlights**
+A predictive analytics research project focused on estimating student examination performance and identifying students who may need academic support.
+
+**Key Features**
 - Examination marks prediction.
-- Linear Regression, Random Forest, and Decision Tree models.
+- Linear Regression.
+- Random Forest and Decision Tree models.
 - Early-warning academic risk prediction.
-- Calibrated XGBoost-based risk analysis.
-- SHAP-based model explainability.
+- XGBoost-based risk analysis.
+- SHAP-based explainability.
 
-**Stack:** Python · Scikit-learn · Pandas · NumPy · XGBoost · SHAP
+**Technology Stack:** Python, Scikit-learn, Pandas, NumPy, XGBoost, SHAP.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 09 — Review Web App
-**Dynamic Form Builder & Analytics**
+### 09. Review Web App — Form Builder & Analytics
 
-A web application for creating custom forms, collecting responses, and analyzing submitted data.
+**Category:** Full-Stack Web Development
 
-**Engineering highlights**
+A dynamic form-building platform designed to create custom questionnaires, collect responses, and analyze submitted data through interactive dashboards.
+
+**Key Features**
 - Dynamic form builder with multiple question types.
 - Public form sharing and response collection.
 - QR code and source-based response tracking.
@@ -230,31 +251,32 @@ A web application for creating custom forms, collecting responses, and analyzing
 - Dashboard analytics and CSV export.
 - Firebase authentication and real-time data integration.
 
-**Stack:** React · TypeScript · Vite · Firebase · Firestore · Recharts · Tailwind CSS
+**Technology Stack:** React, TypeScript, Vite, Firebase, Firestore, Recharts, Tailwind CSS.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-### 10 — Sketch Portfolio
-**Interactive Notebook-Style Developer Portfolio**
+### 10. Sketch Portfolio — Interactive Notebook Portfolio
 
-A creative developer portfolio designed as an interactive digital notebook, combining 3D elements, animations, and page-turn navigation.
+**Category:** Creative Frontend | 3D Web Development
 
-**Engineering highlights**
-- Notebook-inspired interactive interface.
+An interactive developer portfolio inspired by a digital notebook, combining 3D elements, animated page transitions, and creative project presentations.
+
+**Key Features**
+- Notebook-inspired interface.
 - Animated 3D book experience.
-- Page-turn navigation and visual effects.
+- Page-turn navigation.
 - Skills, projects, introduction, and contact sections.
 - Resume preview and project inquiry interface.
 
-**Stack:** React · TypeScript · Vite · Three.js · GSAP
+**Technology Stack:** React, TypeScript, Vite, Three.js, GSAP.
 
-🔒 **Repository:** Private
+**Repository:** Private
 
 ---
 
-## 📂 04. More Things I've Built
+## 📂 04. Other Projects
 
 | Project | Description |
 |---|---|
@@ -265,7 +287,7 @@ A creative developer portfolio designed as an interactive digital notebook, comb
 
 ---
 
-## 🧪 05. What I'm Interested In
+## 🎯 05. Areas of Interest
 
 - Artificial Intelligence and Machine Learning
 - Generative AI and Large Language Models
@@ -278,31 +300,69 @@ A creative developer portfolio designed as an interactive digital notebook, comb
 
 ---
 
-## 📊 06. GitHub Activity
+## 📊 06. GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gauravdev28&show_icons=true&theme=default&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravdev28&layout=compact&theme=default&hide_border=true" alt="Most used languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Gauravdev28&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gauravdev28&theme=github-light&hide_border=true&area=true" alt="GitHub contribution activity graph" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gauravdev28&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+
+</div>
+
+### ⚡ Developer Activity
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Gauravdev28&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Coding%20Activity" alt="GitHub Activity Graph" />
+
+</div>
+
+### 🏁 Contribution Streak
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Gauravdev28&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
+
+### 🐍 Contribution Journey
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Gauravdev28/Gauravdev28/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
 
 </div>
 
 ---
 
-## 📖 07. A Note Before You Leave
+## 📈 07. Contribution Activity
 
 <div align="center">
 
-*Every project starts with an idea.*
+*Every contribution represents another step in the learning journey.*
 
-*Every idea becomes better through experimentation, debugging, and learning.*
+<img src="https://komarev.com/ghpvc/?username=Gauravdev28&style=flat-square&color=6C8EBF&label=PROFILE+VIEWS" alt="Profile Views" />
 
-**Thanks for exploring my notebook!**
+</div>
 
-[![GitHub](https://img.shields.io/badge/Explore_My_GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Gauravdev28)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
+---
+
+## 🤝 08. Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-Gauravdev28-181717?style=for-the-badge&logo=github)](https://github.com/Gauravdev28)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C8EBF?style=for-the-badge&logo=vercel)](https://gauravagl.vercel.app)
+
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail)](mailto:gauravagldeveloper28@gmail.com)
+
+<br/>
+
+**Thanks for visiting my GitHub profile!**
 
 *Keep building. Keep learning. Keep creating. ✨*
 
