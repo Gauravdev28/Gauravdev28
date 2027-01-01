@@ -181,7 +181,7 @@ A conversational restaurant assistant that uses speech recognition, locally host
 
 **Tech Stack:** Python, FastAPI, React, Ollama, Qwen, Faster-Whisper, Piper TTS.
 
-[View Repository](https://github.com/Gauravdev28/restaurant_voiceassistant)
+**Repository:** Private (I made this project private).
 
 ---
 
