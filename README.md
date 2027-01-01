@@ -33,35 +33,37 @@ I enjoy designing and developing complete software products, exploring intellige
 
 ## Technical Skills
 
-<div align="center">
-
 **Programming Languages**
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,dart,html,css&theme=dark&perline=7" alt="Python, C++, JavaScript, TypeScript, Dart, HTML and CSS" />
+Python · C++ · JavaScript · TypeScript · Dart · SQL · HTML · CSS
 
 **Frontend Development**
 
-<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs&theme=dark&perline=7" alt="React, Vite, Tailwind CSS and Three.js" />
+React · Vite · Tailwind CSS · Three.js · GSAP · Recharts
 
 **Backend Development**
 
-<img src="https://skillicons.dev/icons?i=django,fastapi&theme=dark&perline=7" alt="Django and FastAPI" />
+Django · Django REST Framework · FastAPI · REST APIs · Celery · Django Channels
 
 **AI & Machine Learning**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark&perline=7" alt="PyTorch, TensorFlow and Scikit-learn" />
+Scikit-learn · PyTorch · Pandas · NumPy · XGBoost · SHAP · CNN · Vision Transformers
+
+**Generative AI & Voice AI**
+
+Ollama · Qwen · Faster-Whisper · Piper TTS · LLM Integration
 
 **Databases & Cloud**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,redis&theme=dark&perline=7" alt="PostgreSQL, MySQL, SQLite, Firebase and Redis" />
+PostgreSQL · MySQL · SQLite · Firebase · Firestore · Redis
 
-**Tools & Development Environment**
+**Mobile & Application Development**
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark&perline=7" alt="Git, GitHub, Docker, Linux and Visual Studio Code" />
+Flutter · Dart · Riverpod · Drift
 
-</div>
+**Tools & Infrastructure**
 
-**Additional technologies:** Django REST Framework · Django Channels · Celery · Recharts · GSAP · XGBoost · SHAP · Vision Transformers · Ollama · Qwen · Faster-Whisper · Piper TTS · Firestore · Riverpod · Drift · Nginx · Docker Compose
+Git · GitHub · Docker · Docker Compose · Nginx · Linux · VS Code
 
 ---
 
