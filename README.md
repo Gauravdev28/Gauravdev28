@@ -31,39 +31,37 @@ I enjoy designing and developing complete software products, exploring intellige
 
 ---
 
-## 🧰 Technical Skills
+## Technical Skills
+
+<div align="center">
 
 **Programming Languages**
 
-`Python` `C++` `JavaScript` `TypeScript` `Dart` `SQL` `HTML` `CSS`
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts,dart,html,css&theme=dark&perline=7" alt="Python, C++, JavaScript, TypeScript, Dart, HTML and CSS" />
 
 **Frontend Development**
 
-`React` `Vite` `Tailwind CSS` `Three.js` `GSAP` `Recharts`
+<img src="https://skillicons.dev/icons?i=react,vite,tailwind,threejs&theme=dark&perline=7" alt="React, Vite, Tailwind CSS and Three.js" />
 
 **Backend Development**
 
-`Django` `Django REST Framework` `FastAPI` `REST APIs` `Celery` `Django Channels`
+<img src="https://skillicons.dev/icons?i=django,fastapi&theme=dark&perline=7" alt="Django and FastAPI" />
 
-**Artificial Intelligence & Machine Learning**
+**AI & Machine Learning**
 
-`Scikit-learn` `PyTorch` `Pandas` `NumPy` `XGBoost` `SHAP` `CNN` `Vision Transformers`
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark&perline=7" alt="PyTorch, TensorFlow and Scikit-learn" />
 
-**Generative AI & Voice AI**
+**Databases & Cloud**
 
-`Ollama` `Qwen` `Faster-Whisper` `Piper TTS` `LLM Integration`
+<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,firebase,redis&theme=dark&perline=7" alt="PostgreSQL, MySQL, SQLite, Firebase and Redis" />
 
-**Databases**
+**Tools & Development Environment**
 
-`PostgreSQL` `MySQL` `SQLite` `Firebase` `Firestore` `Redis`
+<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode&theme=dark&perline=7" alt="Git, GitHub, Docker, Linux and Visual Studio Code" />
 
-**Mobile & Application Development**
+</div>
 
-`Flutter` `Dart` `Riverpod` `Drift`
-
-**Tools & Infrastructure**
-
-`Git` `GitHub` `Docker` `Docker Compose` `Nginx` `Linux` `VS Code`
+**Additional technologies:** Django REST Framework · Django Channels · Celery · Recharts · GSAP · XGBoost · SHAP · Vision Transformers · Ollama · Qwen · Faster-Whisper · Piper TTS · Firestore · Riverpod · Drift · Nginx · Docker Compose
 
 ---
 
