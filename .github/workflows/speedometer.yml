@@ -5,8 +5,7 @@ on:
   schedule:
     - cron: "17 0 * * *"
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - ".github/workflows/speedometer.yml"
 
@@ -22,54 +21,44 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          response="$(curl -fsSL "https://github-contributions-api.jogruber.de/v4/Gauravdev28?y=2026")"
+          response="$(curl -fsSL 'https://github-contributions-api.jogruber.de/v4/Gauravdev28?y=2026')"
           total="$(jq -r '.total["2026"] // empty' <<< "$response")"
-          if [[ -z "$total" || ! "$total" =~ ^[0-9]+$ ]]; then
-            echo "Could not read the 2026 contribution total." >&2
-            exit 1
-          fi
+          [[ "$total" =~ ^[0-9]+$ ]] || { echo 'Invalid contribution total' >&2; exit 1; }
           echo "total=$total" >> "$GITHUB_OUTPUT"
 
-      - name: Render 0–1500 animated speedometer
+      - name: Render top-half 0 to 1500 speedometer
         env:
           TOTAL: ${{ steps.stats.outputs.total }}
         shell: bash
         run: |
           set -euo pipefail
           mkdir -p dist
-          max=1500
           value="$TOTAL"
-          if (( value > max )); then value="$max"; fi
-          angle="$(awk -v n="$value" -v m="$max" 'BEGIN { printf "%.2f", (n/m)*180 }')"
-          dash_offset="$(awk -v n="$value" -v m="$max" 'BEGIN { printf "%.2f", 283-(283*n/m) }')"
-          needle_angle="$(awk -v a="$angle" 'BEGIN { printf "%.2f", -90+a }')"
-          cat > dist/speedometer.svg <<SVG
-          <svg xmlns="http://www.w3.org/2000/svg" width="340" height="245" viewBox="0 0 340 245" role="img" aria-label="2026 GitHub contributions: $TOTAL out of 1500">
-            <defs>
-              <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stop-color="#6C8EBF"/>
-                <stop offset="100%" stop-color="#A78BFA"/>
-              </linearGradient>
-            </defs>
-            <rect width="340" height="245" rx="18" fill="#1b1b2a"/>
-            <text x="170" y="30" text-anchor="middle" fill="#9dbcf8" font-size="13" font-family="Arial" letter-spacing="1.5">2026 CONTRIBUTIONS</text>
-            <path d="M55 172 A115 115 0 0 1 285 172" fill="none" stroke="#343448" stroke-width="15" stroke-linecap="round"/>
-            <path d="M55 172 A115 115 0 0 1 285 172" fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="round" stroke-dasharray="361.3" stroke-dashoffset="$dash_offset"/>
+          (( value > 1500 )) && value=1500
+          angle="$(awk -v n="$value" 'BEGIN { printf "%.2f", -90 + (n/1500)*180 }')"
+          offset="$(awk -v n="$value" 'BEGIN { printf "%.2f", 361.28*(1-n/1500) }')"
+          cat > dist/speedometer-2026.svg <<SVG
+          <svg xmlns="http://www.w3.org/2000/svg" width="360" height="245" viewBox="0 0 360 245" role="img" aria-label="2026 GitHub contributions: $TOTAL of 1500">
+            <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#6C8EBF"/><stop offset="100%" stop-color="#A78BFA"/></linearGradient></defs>
+            <rect width="360" height="245" rx="18" fill="#1b1b2a"/>
+            <text x="180" y="29" text-anchor="middle" fill="#9dbcf8" font-size="13" font-family="Arial" letter-spacing="1.5">2026 CONTRIBUTIONS</text>
+            <path d="M65 174 A115 115 0 0 0 295 174" fill="none" stroke="#343448" stroke-width="15" stroke-linecap="round"/>
+            <path d="M65 174 A115 115 0 0 0 295 174" fill="none" stroke="url(#g)" stroke-width="15" stroke-linecap="round" stroke-dasharray="361.28" stroke-dashoffset="$offset"/>
             <g>
-              <path d="M170 172 L170 75" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
-              <animateTransform attributeName="transform" type="rotate" values="-90 170 172;$needle_angle 170 172" keyTimes="0;1" dur="5s" repeatCount="indefinite"/>
+              <path d="M180 174 L180 78" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+              <animateTransform attributeName="transform" type="rotate" values="-90 180 174;$angle 180 174;-90 180 174" keyTimes="0;0.75;1" dur="5s" repeatCount="indefinite"/>
             </g>
-            <circle cx="170" cy="172" r="8" fill="#A78BFA" stroke="#ffffff" stroke-width="2"/>
-            <text x="170" y="139" text-anchor="middle" fill="#ffffff" font-size="30" font-weight="bold" font-family="Arial">$TOTAL</text>
-            <text x="170" y="158" text-anchor="middle" fill="#b8b8d0" font-size="10" font-family="Arial">CONTRIBUTIONS</text>
-            <text x="55" y="202" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial">0</text>
-            <text x="170" y="58" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial">750</text>
-            <text x="285" y="202" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial">1500</text>
-            <text x="170" y="229" text-anchor="middle" fill="#b8b8d0" font-size="10" font-family="Arial">TARGET: 1500 CONTRIBUTIONS</text>
+            <circle cx="180" cy="174" r="8" fill="#A78BFA" stroke="#ffffff" stroke-width="2"/>
+            <text x="180" y="139" text-anchor="middle" fill="#ffffff" font-size="30" font-weight="bold" font-family="Arial">$TOTAL</text>
+            <text x="180" y="157" text-anchor="middle" fill="#b8b8d0" font-size="10" font-family="Arial">CONTRIBUTIONS</text>
+            <text x="65" y="205" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial">0</text>
+            <text x="180" y="55" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial">750</text>
+            <text x="295" y="205" text-anchor="middle" fill="#9dbcf8" font-size="11" font-family="Arial">1500</text>
+            <text x="180" y="231" text-anchor="middle" fill="#b8b8d0" font-size="10" font-family="Arial">TARGET: 1500 CONTRIBUTIONS</text>
           </svg>
           SVG
 
-      - name: Publish SVG to output branch
+      - name: Publish SVG
         uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
