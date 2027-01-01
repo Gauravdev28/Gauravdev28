@@ -8,7 +8,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Gauravdev28-24292f?style=flat-square&logo=github)](https://github.com/Gauravdev28)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/gauravdeveloper)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C8EBF?style=flat-square&logo=vercel)](https://gauravagl.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-6C8EBF?style=flat-square&logo=vercel)](https://gauravdeveloper.vercel.app)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail)](mailto:gauravagldeveloper28@gmail.com)
 
 *Welcome to my digital notebook — a collection of things I build, learn, and explore.*
